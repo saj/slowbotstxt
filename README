@@ -1,0 +1,4 @@
+Serve robots.txt slowly, one byte at a time.
+
+Edit robots.txt to suit your preferences, build, then ask your web server
+to proxy /robots.txt to this little program.
